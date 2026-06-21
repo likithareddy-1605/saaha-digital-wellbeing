@@ -1,0 +1,6 @@
+{
+  "name": "SAAHA",
+  "description": "An AI-powered digital wellbeing companion to balance screen time and build long-term healthy habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
