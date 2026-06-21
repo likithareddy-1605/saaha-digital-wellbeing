@@ -1,33 +1,20 @@
-# 🌿 SAAHA – AI-Powered Digital Wellbeing App
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-## Balance Your Screen, Balance Your Life
+# Run and deploy your AI Studio app
 
-SAAHA is an AI-powered Digital Wellbeing application designed to help users build healthier smartphone habits through personalized goal setting, habit tracking, AI coaching, and interactive learning.
-Helping users build healthier digital habits through personalized goals, AI guidance, and mindful smartphone usage.
-## ✨ Features
+This contains everything you need to run your app locally.
 
-- Personalized onboarding based on age and occupation
-- AI-powered goal planning
-- Daily task checklist
-- Streaks & Achievement Badges
-- AI Coach
-- Visual Learning Hub
-- Personalized recommendations
-- Dark Mode
-- Mobile-first responsive design
+View your app in AI Studio: https://ai.studio/apps/45e6f26f-6be6-461d-870b-edb713f28611
 
-## 🛠️ Tech Stack
+## Run Locally
 
-- React
-- TypeScript
-- Vite
-- Google AI Studio
-- Gemini API
-- Vercel
+**Prerequisites:**  Node.js
 
-## 🌐 Live Demo
-https://saaha-digital-wellbeing.vercel.app
 
----
-
-Developed by **VAKA LIKITHA REDDY**
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

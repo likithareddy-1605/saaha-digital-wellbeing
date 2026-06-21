@@ -782,7 +782,7 @@ export default function VisualTutorial({ lesson, onBack, onComplete }: VisualTut
 
       {/* 2. Visual Content Box */}
       {!submittingQuiz && !showBadgeScreen && (
-        <div className="flex-1 flex flex-col justify-center py-6 space-y-6">
+        <div className="flex-1 flex flex-col justify-start md:justify-center py-3 md:py-6 space-y-4 md:space-y-6">
           
           {/* Step indicator progress bars */}
           <div className="space-y-1.5">
@@ -842,7 +842,7 @@ export default function VisualTutorial({ lesson, onBack, onComplete }: VisualTut
 
       {/* 3. Interactive Quiz Screen */}
       {submittingQuiz && !showBadgeScreen && (
-        <div className="flex-1 flex flex-col justify-center py-6 space-y-6">
+        <div className="flex-1 flex flex-col justify-start md:justify-center py-3 md:py-6 space-y-4 md:space-y-6">
           <div className="space-y-1 text-center">
             <span className="text-[9px] font-black uppercase text-[#A294F9] bg-[#E5D9F2] px-3.5 py-1 tracking-widest rounded-full">
               INTERACTIVE MINI QUIZ
@@ -941,7 +941,7 @@ export default function VisualTutorial({ lesson, onBack, onComplete }: VisualTut
 
       {/* 4. Celebrate Badge Screen */}
       {showBadgeScreen && (
-        <div className="flex-1 flex flex-col justify-center items-center py-6 space-y-8 animate-fade-in">
+        <div className="flex-1 flex flex-col justify-start md:justify-center items-center py-3 md:py-6 space-y-4 md:space-y-8 animate-fade-in">
           
           <div className="text-center space-y-1.5">
             <span className="text-[10px] font-black uppercase text-[#A294F9] bg-[#E5D9F2] px-4 py-1.5 tracking-widest rounded-full animate-bounce inline-block">
